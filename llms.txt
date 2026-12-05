@@ -12,6 +12,7 @@ A depot goes live in seven stages: scoping, data, rates, build, parallel run, go
 
 - [Home](https://roadmapconsulting.co.uk/): what the work covers, the seven-stage method, and what owners, finance directors, transport managers, planners and IT each need to see
 - [Help for teams already on Qargo](https://roadmapconsulting.co.uk/qargo/): independent Qargo specialist support for operators who are already live
+- [TMS, telematics and the links between them](https://roadmapconsulting.co.uk/modernise/): for operators moving off paper and spreadsheets, putting in a TMS, linking telematics such as Samsara, driver apps, pallet networks and accounts. Nick is independent of Samsara and Qargo, and neither endorses his work
 - [Sample one-page plan (PDF)](https://roadmapconsulting.co.uk/sample-plan.pdf): the format of the written plan, with a fictional client
 - [Privacy notice](https://roadmapconsulting.co.uk/privacy.html)
 
